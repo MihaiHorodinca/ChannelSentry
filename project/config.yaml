@@ -1,0 +1,42 @@
+check_interval_minutes: 15
+
+channels:
+  - id: "UCqK_GSMbpiV8spgD3ZGloSw"
+    name: "Coin Bureau"
+    ntfy_topic: "ChannelSentry-CoinBureau"
+  - id: "UCKVtBpONPhVWez_0X-yVCOw"
+    name: "Money Bureau"
+    ntfy_topic: "ChannelSentry-MoneyBureau"
+  - id: "UCRvqjQPSeaWn-uEx-w0XOIg"
+    name: "Into The Cryptoverse"
+    ntfy_topic: "ChannelSentry-IntoTheCryptoverse"
+  - id: "UCAl9Ld79qaZxp9JzEOwd3aA"
+    name: "Bankless"
+    ntfy_topic: "ChannelSentry-Bankless"
+  - id: "UChpleBmo18P08aKCIgti38g"
+    name: "Matt Wolfe"
+    ntfy_topic: "ChannelSentry-MattWolfe"
+  - id: "UCNJ1Ymd5yFuUPtn21xtRbbw"
+    name: "AI Explained"
+    ntfy_topic: "ChannelSentry-AIExplained"
+  - id: "UCbfYPyITQ-7l4upoX8nvctg"
+    name: "Two Minute Papers"
+    ntfy_topic: "ChannelSentry-TwoMinutePapers"
+
+notification:
+  ntfy_server: "https://ntfy.sh"
+  ntfy_topic: "ChannelSentry"
+
+summarization:
+  model: "deepseek-v4-pro"
+  prompt_file: "prompts/summary_prompt.txt"
+
+whisper:
+  provider: "groq"
+  model: "whisper-large-v3"
+  max_upload_mb: 24
+  chunk_duration_minutes: 30
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
